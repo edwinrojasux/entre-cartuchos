@@ -5,6 +5,13 @@ explorar consolas y gestionar una colección personal de videojuegos.
 
 Proyecto académico del curso de Desarrollo Full Stack Python de EBAC.
 
+## Sitio publicado
+
+[Visitar Entre Cartuchos](https://entre-cartuchos.netlify.app)
+
+Aplicación desplegada en Netlify con integración continua
+desde GitHub y Netlify Functions para consultar la API de RAWG.
+
 ## Funcionalidades
 
 - Catálogo conectado a RAWG API.
